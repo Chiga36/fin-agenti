@@ -1,0 +1,80 @@
+# Virtual Environments
+.venv/
+venv/
+env/
+ENV/
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# IDE & Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+*.sublime-project
+*.sublime-workspace
+
+# Local Storage & Cache
+storage/
+*.db
+*.sqlite
+*.sqlite3
+.cache/
+*.log
+
+# LangChain/AI Related
+.langchain_cache
+langsmith_cache/
+.chroma_cache/
+chroma_cache/
+
+# Evaluation Reports & Temp Files
+evaluation_report.csv
+*.tmp
+*.temp
+
+# macOS
+.AppleDouble
+.LSOverride
+
+# Windows
+$RECYCLE.BIN/
+ehthumbs.db
+
+# Node (if using any JS tools)
+node_modules/
+.npm
+
+# OS specific
+.gitkeep
+
+uv.lock
+.python-version
+pyproject.toml
